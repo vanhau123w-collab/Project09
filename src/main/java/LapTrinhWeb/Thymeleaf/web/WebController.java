@@ -19,4 +19,4 @@ public class WebController {
 
     @GetMapping("/graphql-tester")
     public String graphqlTester() { return "graphql"; }
- }
+}

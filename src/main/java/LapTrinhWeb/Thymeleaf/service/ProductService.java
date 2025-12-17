@@ -1,17 +1,17 @@
 package LapTrinhWeb.Thymeleaf.service;
 
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import org.springframework.stereotype.Service;
+
 import LapTrinhWeb.Thymeleaf.model.Category;
 import LapTrinhWeb.Thymeleaf.model.Product;
 import LapTrinhWeb.Thymeleaf.model.User;
 import LapTrinhWeb.Thymeleaf.repository.CategoryRepository;
 import LapTrinhWeb.Thymeleaf.repository.ProductRepository;
 import LapTrinhWeb.Thymeleaf.repository.UserRepository;
-import org.springframework.stereotype.Service;
-
-import java.math.BigDecimal;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
 
 @Service
 public class ProductService {
